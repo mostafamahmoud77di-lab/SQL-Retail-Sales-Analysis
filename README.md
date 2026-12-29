@@ -23,7 +23,7 @@ An end-to-end **retail sales analytics project** built with **SQL Server** and *
 The raw staging table (`dbo.[Central data]`) was cleaned (`NULL` sales replaced with `0`) and normalized into a relational schema inside **`SuperstoreDB`**:
 * **Dimension Tables:** `Segments`, `ShipModes`, `Categories`, `SubCategories`, `States`, `Locations`, `Customers`, `Products`, `Orders`
 * **Fact Table:** `FactSales` (`RowID`, `OrderID`, `ProductKey`, `Sales`, `Quantity`, `Discount`, `Profit`)
-* **Validation Check:** Automated row-count and financial reconciliation between staging and fact tables.
+* **Validation Check:** Automated row-count check and fact table totals between staging and fact tables.
 
 ---
 
